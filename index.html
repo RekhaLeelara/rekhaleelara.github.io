@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Your Name | Data Scientist & ML Engineer</title>
-<meta name="description" content="Portfolio of Your Name — Data Scientist & Machine Learning Engineer.">
+<title>Rekha Leelaraman | Data Scientist & ML Engineer</title>
+<meta name="description" content="Portfolio of Rekha Leelaraman — Data Scientist & Machine Learning Engineer.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -226,7 +226,7 @@
 
 <nav>
   <div class="nav-inner">
-    <a href="#home" class="logo" id="logo">YN.</a>
+    <a href="#home" class="logo" id="logo">RL.</a>
     <button class="burger" id="burger" aria-label="Menu">☰</button>
     <ul class="nav-links" id="navlinks">
       <li><a href="#projects">Projects</a></li>
@@ -325,8 +325,8 @@
    ✏️  EDIT EVERYTHING BELOW — this is the only part you need to change.
    ===================================================================== */
 const SITE = {
-  name: "Your Name",
-  initials: "YN",
+  name: "Rekha Leelaraman",
+  initials: "RL",
   // ── FIRST SCREEN (generic: how AI/ML evolved) ─────────────────────
   headline: 'The Age of <span class="grad">AI</span>',      // wrap words in <span class="grad"> for the gradient
   eras: ["Rules → Learning → Reasoning", "From Expert Systems to Machine Learning", "From Deep Learning to Transformers", "From Generative AI to AI Agents"],
@@ -345,7 +345,7 @@ const SITE = {
   ],
   stack: ["Neural Networks","Transformers","LLMs","Generative AI","AI Agents","RAG","Computer Vision","NLP","Reinforcement Learning","MLOps","Python","PyTorch","TensorFlow","Scikit-learn","HuggingFace","LangChain"],
   email: "you@example.com",
-  github: "https://github.com/your-username",
+  github: "https://github.com/RekhaLeelara",
   linkedin: "https://www.linkedin.com/in/your-profile",
   photo: "",            // e.g. "images/me.jpg" — leave empty to show initials
   about: [
@@ -369,12 +369,12 @@ const SITE = {
   // image: put files in an "images" folder, e.g. "images/vale.png". Leave "" for gradient art.
   // Any link left as "" is hidden automatically.
   projects: [
-    { title: "Vale App", cat: "GenAI", featured: true,
-      status: "In Progress", progress: 60, progressNote: "Building core features",
-      desc: "My current project: an AI-powered app (replace with a one-line description of what Vale does and who it's for). Built end to end, from model to interface.",
-      tags: ["Python","LLM","FastAPI","React"], metrics: ["🚧 Actively building","📅 Started 2026"],
+    { title: "Vale Support Router", cat: "GenAI", featured: true,
+      status: "MVP Complete", progress: 85, progressNote: "Next: hybrid retrieval (BM25 + pgvector) and real web search",
+      desc: "A customer-support assistant that routes each question to the right source: policy documents, the customer's own orders in PostgreSQL, or the web. AI-written SQL can only read the signed-in customer's rows, enforced by Row-Level Security.",
+      tags: ["Python","OpenAI","PostgreSQL","Row-Level Security","BM25","Streamlit","Docker"], metrics: ["🎯 Routing 57% → 82%","🛡️ 95 tests incl. security"],
       emoji: "✨", grad: "linear-gradient(135deg,#1a1450,#4f46e5 55%,#8b7cf6)", image: "images/vale.svg",
-      github: "#", demo: "", story: "#" },
+      github: "https://github.com/RekhaLeelara/support-router", demo: "https://youtu.be/yQTFuy0XWsc", story: "https://github.com/RekhaLeelara/support-router#readme" },
     { title: "Google Reviews Insight Analyzer", cat: "NLP",
       desc: "Collects Google reviews for a business, scores sentiment, groups feedback into themes, and summarizes what customers love and complain about.",
       tags: ["NLP","Sentiment Analysis","Topic Modeling","Streamlit"], metrics: ["⭐ Review analytics","💬 Theme summaries"],
@@ -405,7 +405,7 @@ const SITE = {
   // link: a page in your repo (e.g. "blog/my-post.html"), or a Medium / Substack / LinkedIn URL.
   // Leave link "" to show the post as "Coming soon".
   blog: [
-    { title: "Why I'm Building Vale", date: "Dec 2026", read: "5 min read",
+    { title: "Building Vale: An AI Support Router", date: "Dec 2026", read: "5 min read",
       tags: ["Build Log","GenAI"],
       excerpt: "The problem I set out to solve, the first prototype, and what I learned in the first few weeks of building.",
       link: "blog/sample-post.html" },
@@ -458,7 +458,7 @@ if (feat) {
     <article class="glass proj feat reveal">
       ${thumb(feat)}
       <div class="proj-body">
-        <span class="status"><span class="dot"></span>Currently Building · ${esc(feat.status || 'In Progress')}</span>
+        <span class="status"><span class="dot"></span>${esc(feat.status || "In Progress")}</span>
         <h3>${esc(feat.title)}</h3>
         <p>${esc(feat.desc)}</p>
         ${feat.progress != null ? `<div class="progress-bar"><i style="width:${+feat.progress}%"></i></div>
