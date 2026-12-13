@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1a0b3d"/><stop offset=".6" stop-color="#3a1680"/><stop offset="1" stop-color="#7b2fd4"/></linearGradient>
+<linearGradient id="cyl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1e6fd9"/><stop offset=".5" stop-color="#7cc8ff"/><stop offset="1" stop-color="#1e6fd9"/></linearGradient>
+<radialGradient id="glow"><stop offset="0" stop-color="#60c5ff" stop-opacity=".6"/><stop offset="1" stop-color="#60c5ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="arr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#c4b5fd" stop-opacity="0"/><stop offset="1" stop-color="#c4b5fd"/></linearGradient>
+</defs>
+<rect width="800" height="480" fill="url(#bg)"/>
+<ellipse cx="400" cy="330" rx="220" ry="60" fill="none" stroke="#a78bfa" stroke-opacity=".4" stroke-dasharray="4 8"/>
+<ellipse cx="400" cy="330" rx="300" ry="90" fill="none" stroke="#a78bfa" stroke-opacity=".25" stroke-dasharray="2 10"/>
+<circle cx="400" cy="250" r="170" fill="url(#glow)"/>
+<g transform="translate(90 120)">
+<rect x="16" y="-14" width="120" height="156" rx="10" fill="#c4b5fd" opacity=".35" transform="rotate(-8)"/>
+<rect x="8" y="-6" width="120" height="156" rx="10" fill="#ddd6fe" opacity=".6" transform="rotate(-3)"/>
+<rect width="120" height="156" rx="10" fill="#fff"/>
+<rect x="16" y="18" width="60" height="10" rx="5" fill="#7c3aed"/>
+<g fill="#cbd5e1"><rect x="16" y="40" width="88" height="7" rx="3.5"/><rect x="16" y="54" width="80" height="7" rx="3.5"/><rect x="16" y="68" width="88" height="7" rx="3.5"/><rect x="16" y="82" width="60" height="7" rx="3.5"/><rect x="16" y="104" width="88" height="7" rx="3.5"/><rect x="16" y="118" width="70" height="7" rx="3.5"/></g>
+<text x="30" y="190" fill="#e9d5ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">DOCUMENTS</text>
+</g>
+<rect x="240" y="196" width="80" height="6" rx="3" fill="url(#arr)"/><path d="M320 189l16 10-16 10z" fill="#c4b5fd"/>
+<g transform="translate(340 140)">
+<ellipse cx="60" cy="150" rx="60" ry="18" fill="#1e6fd9"/>
+<rect x="0" y="30" width="120" height="120" fill="url(#cyl)"/>
+<ellipse cx="60" cy="110" rx="60" ry="18" fill="none" stroke="#bfe6ff" stroke-width="3" opacity=".8"/>
+<ellipse cx="60" cy="70" rx="60" ry="18" fill="none" stroke="#bfe6ff" stroke-width="3" opacity=".8"/>
+<ellipse cx="60" cy="30" rx="60" ry="18" fill="#a5dcff"/>
+<text x="60" y="200" text-anchor="middle" fill="#e9d5ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">VECTOR DB</text>
+</g>
+<g fill="#7cc8ff" stroke="#bfe6ff" stroke-opacity=".5">
+<rect x="350" y="80" width="26" height="26" rx="6" transform="rotate(20 363 93)"/><rect x="440" y="70" width="22" height="22" rx="5" transform="rotate(-15 451 81)"/><rect x="300" y="300" width="20" height="20" rx="5" transform="rotate(30 310 310)"/><rect x="490" y="310" width="24" height="24" rx="6" transform="rotate(-25 502 322)"/>
+</g>
+<rect x="480" y="196" width="80" height="6" rx="3" fill="url(#arr)"/><path d="M560 189l16 10-16 10z" fill="#c4b5fd"/>
+<g transform="translate(590 120)">
+<rect width="150" height="70" rx="16" fill="#fff"/><path d="M24 70l-6 18 22-18z" fill="#fff"/>
+<rect x="16" y="18" width="110" height="8" rx="4" fill="#475569"/><rect x="16" y="34" width="90" height="8" rx="4" fill="#94a3b8"/><rect x="16" y="50" width="50" height="8" rx="4" fill="#7c3aed"/>
+<rect x="20" y="110" width="130" height="50" rx="16" fill="#7c3aed"/><rect x="36" y="126" width="90" height="7" rx="3.5" fill="#fff"/><rect x="36" y="140" width="60" height="7" rx="3.5" fill="#e9d5ff"/>
+<text x="38" y="196" fill="#e9d5ff" font-family="Arial, sans-serif" font-size="14" font-weight="700">ANSWER</text>
+</g>
+</svg>

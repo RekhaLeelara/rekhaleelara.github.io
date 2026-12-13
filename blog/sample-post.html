@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- ✏️ Copy this file for each new post (e.g. blog/my-new-post.html), then edit the title and article below. -->
+<title>Why I'm Building Vale | Your Name</title>
+<meta name="description" content="The problem I set out to solve, the first prototype, and what I learned.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--bg:#050a1a;--card:#0e1629;--line:#1c2742;--text:#e6ebf5;--muted:#9aa6bf;--blue:#4fa3e8;--purple:#8b7cf6;--pill:#13213b}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--text);font-family:Inter,system-ui,sans-serif;line-height:1.75}
+  a{color:var(--blue);text-decoration:none} a:hover{color:#7cc0ff}
+  nav{position:sticky;top:0;z-index:10;background:rgba(8,13,28,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav-inner{max-width:1200px;margin:auto;display:flex;justify-content:space-between;align-items:center;padding:20px 24px}
+  .logo{font-weight:700;font-size:1.5rem;color:#fff}
+  .back{color:#d7deea} .back:hover{color:var(--blue)}
+  #progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:20;background:linear-gradient(90deg,var(--blue),var(--purple))}
+  header{text-align:center;padding:80px 24px 50px;background:radial-gradient(ellipse at top,rgba(139,124,246,.18),transparent 65%)}
+  .meta{color:var(--muted);font-size:.95rem;display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
+  h1{font-family:"Space Mono",monospace;font-size:clamp(2rem,5vw,3.2rem);line-height:1.2;max-width:900px;margin:auto}
+  .pills{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+  .pill{background:var(--pill);color:#5fb4f5;border:1px solid #1d3256;padding:5px 15px;border-radius:999px;font-size:.88rem;font-weight:500}
+  article{max-width:760px;margin:0 auto;padding:20px 24px 80px;font-size:1.1rem;color:#d3dae7}
+  article h2{font-family:"Space Mono",monospace;color:#fff;font-size:1.6rem;margin:48px 0 16px}
+  article h3{color:#fff;font-size:1.25rem;margin:32px 0 12px}
+  article p{margin-bottom:20px}
+  article ul,article ol{margin:0 0 20px 24px} article li{margin-bottom:8px}
+  article img{max-width:100%;border-radius:12px;border:1px solid var(--line);margin:12px 0 24px}
+  blockquote{border-left:4px solid var(--purple);background:rgba(139,124,246,.08);padding:16px 22px;border-radius:0 10px 10px 0;margin:0 0 24px;color:#e2e7f2;font-style:italic}
+  code{font-family:"Space Mono",monospace;background:#111b33;padding:2px 7px;border-radius:5px;font-size:.92em;color:#9fd0ff}
+  pre{background:#0b1326;border:1px solid var(--line);border-radius:12px;padding:20px;overflow-x:auto;margin:0 0 24px}
+  pre code{background:none;padding:0;color:#d3dae7;font-size:.92rem;line-height:1.6}
+  .callout{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px 24px;margin:0 0 24px}
+  .end{border-top:1px solid var(--line);margin-top:56px;padding-top:28px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+  footer{text-align:center;padding:30px 20px;color:#6b7690;border-top:1px solid var(--line);font-size:.9rem}
+</style>
+</head>
+<body>
+<div id="progress"></div>
+<nav><div class="nav-inner">
+  <a href="../index.html" class="logo">YN.</a>
+  <a href="../index.html#blog" class="back">← All posts</a>
+</div></nav>
+
+<header>
+  <div class="meta"><span>🗓 Dec 2026</span><span>⏱ 5 min read</span><span>✍️ Your Name</span></div>
+  <h1>Why I'm Building Vale</h1>
+  <div class="pills"><span class="pill">Build Log</span><span class="pill">GenAI</span></div>
+</header>
+
+<article>
+  <p>This is a sample post. Replace this text with your own writing. A good opening paragraph says what problem you're tackling and why the reader should care, in two or three sentences.</p>
+
+  <h2>The problem</h2>
+  <p>Describe the problem Vale solves. Who has it? What do they do today, and why isn't that good enough?</p>
+
+  <blockquote>Tip: one concrete example of the problem is more convincing than a paragraph of general description.</blockquote>
+
+  <h2>My approach</h2>
+  <p>Explain the solution at a high level: the data, the model or LLM, and how the pieces fit together.</p>
+  <ul>
+    <li><strong>Data:</strong> where it comes from and how you clean it</li>
+    <li><strong>Model:</strong> what you chose and why</li>
+    <li><strong>App:</strong> how users interact with it</li>
+  </ul>
+
+  <h3>A code snippet</h3>
+  <pre><code>from fastapi import FastAPI
+
+app = FastAPI()
+
+@app.get("/health")
+def health():
+    return {"status": "ok"}</code></pre>
+
+  <h2>What I learned</h2>
+  <p>Share the surprises, mistakes and results. Numbers help: accuracy, latency, time saved, or user feedback.</p>
+  <!-- To add an image: put it in the images folder and use: <img src="../images/vale-screenshot.png" alt="Vale app screenshot"> -->
+
+  <div class="callout">🚧 <strong>What's next:</strong> list the next features or experiments you plan to try.</div>
+
+  <div class="end">
+    <a href="../index.html#blog">← Back to all posts</a>
+    <a href="../index.html#projects">See my projects →</a>
+  </div>
+</article>
+
+<footer>© <span id="y"></span> Your Name</footer>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  addEventListener('scroll', () => {
+    const h = document.documentElement;
+    document.getElementById('progress').style.width = (h.scrollTop / (h.scrollHeight - h.clientHeight) * 100) + '%';
+  }, { passive: true });
+</script>
+</body>
+</html>
